@@ -106,13 +106,19 @@ This project is developed as part of an academic and practical learning initiati
 
 ## 📷 Screenshots
 
-*(Add your dashboard screenshots here)*
+<img width="1578" height="911" alt="image" src="https://github.com/user-attachments/assets/ede5f4f4-721a-4e54-9d88-61772f44d169" />
+<img width="1580" height="910" alt="image" src="https://github.com/user-attachments/assets/61126044-e109-4372-a662-8646bb177761" />
+<img width="1577" height="912" alt="image" src="https://github.com/user-attachments/assets/6f8928ea-caa9-4845-93ba-43b85d396d88" />
+<img width="1580" height="912" alt="image" src="https://github.com/user-attachments/assets/99e9288d-151b-43a7-85e4-74040db0ee3b" />
+<img width="1578" height="910" alt="image" src="https://github.com/user-attachments/assets/af5ed142-7bae-4f28-b028-c8e0583ba506" />
+<img width="1577" height="910" alt="image" src="https://github.com/user-attachments/assets/d83f4c64-1aac-4511-ab70-906c11e6ca41" />
 
 ---
 
 ## 📬 Contact
 
 If you found this project useful or have suggestions, feel free to connect!
+email: akashdeepdam@gmail.com
 
 ---
 
